@@ -1,7 +1,9 @@
 import streamlit as st
 from huggingface_hub import InferenceClient
 from ddgs import DDGS
-
+if "google" in st.query_params:
+    st.write("google-site-verification: dfBGwPR996yqbfjiPhkNVCFF8OOktT-xEZunDn8ylgY")
+    st.stop()
 # --- 1. EN ÖNEMLİ KURAL: BU SATIR HER ŞEYDEN ÖNCE GELMELİ ---
 st.set_page_config(page_title="ŞahanGPT PRO", page_icon="🦅", layout="wide")
 
